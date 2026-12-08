@@ -1,0 +1,23 @@
+# Private input data, analysis outputs and local model caches.
+/raw/
+/interim/
+/analysis/
+/prediction/
+/models/
+*.csv
+*.tsv
+*.parquet
+*.npy
+*.npz
+*.pkl
+*.joblib
+
+# Local credentials and machine-specific files.
+.env
+.env.*
+*.key
+*.pem
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/
