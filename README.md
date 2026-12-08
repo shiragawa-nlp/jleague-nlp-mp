@@ -11,7 +11,7 @@
 
 ### 项目简介
 
-这是京都情报大学院大学硕士项目（MP-4）的分析代码。项目以 J1 百年构想联赛的 6 场比赛为例，用自然语言处理分析 X 上的日语公开帖子：用日语 BERT 区分正面、中立和负面情感，用 BERTopic 提取话题，再比较帖子文字能在多大程度上帮助预测互动量。
+本项目以 J1 百年构想联赛的 6 场比赛为例，用自然语言处理分析 X 上的日语公开帖子：用日语 BERT 区分正面、中立和负面情感，用 BERTopic 提取话题，再比较帖子文字能在多大程度上帮助预测互动量。
 
 通过 [X API v2 全历史搜索](https://docs.x.com/x-api/posts/search/introduction) 获取 2,850 条帖子。采集窗口为开球前 24 小时、开球起 150 分钟和此后 24 小时；150 分钟是分析设定，并不表示每场比赛的实际时长。剔除 68 条带有商业推广关键词的帖子后，对 2,782 条做情感与话题分析；再排除一个与比赛关联较弱的话题组的 32 条，得到 2,750 条主分析样本。
 
@@ -35,7 +35,7 @@
 
 ### プロジェクト概要
 
-京都情報大学院大学のマスタープロジェクト（MP-4）で使用した分析コードです。J1百年構想リーグの6試合に関するXの日本語公開投稿を対象に，日本語BERTによる感情分類（肯定・中立・否定），BERTopicによる話題分析，投稿の言語特徴を用いた反応量予測を行いました。
+本プロジェクトは，J1百年構想リーグの6試合に関するXの日本語公開投稿を対象としています。日本語BERTによる感情分類（肯定・中立・否定），BERTopicによる話題分析，投稿の言語特徴を用いた反応量予測を行いました。
 
 [X API v2の全履歴検索](https://docs.x.com/x-api/posts/search/introduction)で2,850件を取得しました。収集区間はキックオフ前24時間，キックオフから150分間，その後24時間です。150分は実際の試合時間ではなく，分析上の区切りです。商業宣伝キーワードに該当した68件を除く2,782件に感情分類と話題抽出を適用し，さらに関連性が低い話題群の32件を除いた2,750件を主分析に用いました。
 
@@ -59,7 +59,7 @@
 
 ### Project overview
 
-This repository accompanies an MP-4 Master Project at The Kyoto College of Graduate Studies for Informatics. It analyzes Japanese-language public X posts about six J1 100 Year Vision League matches. Japanese BERT classifies sentiment as positive, neutral, or negative; BERTopic extracts discussion topics; and predictive models test whether text features help estimate engagement.
+This project analyzes Japanese-language public X posts about six J1 100 Year Vision League matches. Japanese BERT classifies sentiment as positive, neutral, or negative; BERTopic extracts discussion topics; and predictive models test whether text features help estimate engagement.
 
 The dataset was collected through [X API v2 Full-archive Search](https://docs.x.com/x-api/posts/search/introduction). The collection windows were the 24 hours before kickoff, the first 150 minutes after kickoff, and the following 24 hours. The 150-minute window is an analytical convention, not the actual length of every match. Of 2,850 collected posts, 68 flagged by commercial-promotion keywords were removed, leaving 2,782 for sentiment and topic analysis. Excluding 32 posts in a low-relevance topic cluster left 2,750 for the main analysis.
 
